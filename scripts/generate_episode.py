@@ -73,7 +73,7 @@ def call_gemini(api_key: str, model: str, prompt: str, json_mode: bool = False) 
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(req, timeout=180) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
@@ -82,7 +82,7 @@ def call_gemini(api_key: str, model: str, prompt: str, json_mode: bool = False) 
         except Exception as e:
             if attempt == 3:
                 raise
-            wait = 8 * (attempt + 1)
+            wait = 25 * (attempt + 1)
             print(f"[AI] Retry {attempt+1} tra {wait}s dopo errore: {e}")
             import time
             time.sleep(wait)
