@@ -167,7 +167,7 @@ TOPIC: {topic}
 VISUAL BRIEF: {visual_brief}
 
 STRICT TECHNICAL RULES:
-- Default export `const HeroModel: React.FC<HeroProps>` where `HeroProps` is imported from `../../components/CadPrimitives`.
+- Default export `const HeroModel: React.FC<HeroProps>` where `HeroProps` is imported from `../components/CadPrimitives`.
 - Target 4,000 to 18,000 triangles of procedural CAD geometry using THREE.LatheGeometry, THREE.ExtrudeGeometry, THREE.TubeGeometry, and THREE.InstancedMesh.
 - Animate ONLY from `progress` (0..1) and `explode` (0..1). Never use useFrame, Date.now, or external URLs.
 - Output ONLY raw TypeScript code.
@@ -187,7 +187,7 @@ CAD HELPERS REFERENCE:
         except Exception as e:
             err = str(e)
     fallback = """import React from 'react';
-import {ExplodedCadFallback, HeroProps} from '../../components/CadPrimitives';
+import {ExplodedCadFallback, HeroProps} from '../components/CadPrimitives';
 const HeroModel: React.FC<HeroProps> = (props) => <ExplodedCadFallback {...props} />;
 export default HeroModel;
 """
