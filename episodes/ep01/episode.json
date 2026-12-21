@@ -1,0 +1,61 @@
+{
+  "episodeId": "ep01",
+  "title": "Why Your Car's Brakes Fail Under Heavy Load",
+  "channelName": "Obsidian CAD Studio",
+  "thumbnailText": "BRAKE FAILURE",
+  "thumbnailSub": "Hidden Engineering Trap",
+  "fps": 24,
+  "durationSec": 1.87,
+  "durationInFrames": 44,
+  "accent": "#00E5FF",
+  "accentAlt": "#FFAB00",
+  "highlight": "#FF3D71",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 1.87,
+      "chapter": "01",
+      "badge": "TECH",
+      "title": "Why Your Car's Brakes Fail Under Heavy Load",
+      "statLabel": "ANALYSIS",
+      "statValue": "3D",
+      "cameraPreset": 0,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    }
+  ],
+  "words": [
+    {
+      "word": "in",
+      "start": 0.05,
+      "end": 0.486
+    },
+    {
+      "word": "media",
+      "start": 0.486,
+      "end": 0.922
+    },
+    {
+      "word": "res",
+      "start": 0.922,
+      "end": 1.358
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Why Do Car Brakes Fail?",
+      "startSec": 0.0,
+      "endSec": 1.87
+    },
+    {
+      "title": "The Moment of Failure",
+      "startSec": 0.0,
+      "endSec": 1.87
+    },
+    {
+      "title": "The Final Twist",
+      "startSec": 0.0,
+      "endSec": 1.87
+    }
+  ]
+}

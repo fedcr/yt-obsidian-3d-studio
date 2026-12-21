@@ -1,0 +1,11 @@
+=== ep01 ===
+PRIMARY TITLE: Why Your Car's Brakes Fail Under Heavy Load
+
+--- DESCRIPTION ---
+Why do your car's brakes fail under heavy load? In this video, we'll dive deep into the hidden engineering traps behind your car's brake system. From the brake caliper to the brake fluid dynamics, we'll explore the moment of heavy load application and the subsequent brake failure. Don't miss this video if you want to understand the inner workings of your car's brake system.
+
+CHAPTERS:
+00:00:00 Why Your Car's Brakes Fail Under Heavy Load
+
+TAGS: car brakes, brake failure, heavy load, fluid dynamics, thermal stress, engineering traps, car maintenance
+PINNED COMMENT: Why do you think brake failure occurs under heavy load? Share your thoughts in the comments below!
