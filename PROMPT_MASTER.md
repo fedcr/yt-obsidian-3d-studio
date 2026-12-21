@@ -60,3 +60,12 @@ Prioritize evergreen search + browse topics with strong emotional friction (mone
 - **Thumbnail Headline:** Max **3–4 bold words** that amplify curiosity WITHOUT repeating the video title (e.g., "THEY LIED.", "HIDDEN CHIP", "100W TRAP", "40% WASTED").
 - **Description:** First 2 lines hook search + browse, exact `HH:MM:SS` YouTube chapters, concise keyword-rich summary, zero sponsor placeholders.
 - **Pinned Comment:** Short debate-provoking engineering/consumer question.
+
+
+## 7. MANDATORY REFERENCE STORYTELLING STYLE (HIGHEST PRIORITY)
+Every single script MUST replicate the EXACT psychological storytelling cadence of top investigative "hidden trap" documentaries:
+- **Relatable Cold Open (0:00–0:25):** Drop the viewer directly into an everyday moment in SECOND PERSON ("It's Friday night. You plug in your charger...", "You're standing at the store looking at two identical cables..."). Show the deceptive number/promise first, then shatter it immediately.
+- **The "Traps" Structure:** Frame every chapter as a **deliberate, engineered trap or hidden design decision** designed to manipulate the viewer's wallet, habits, or perception — never as a dry textbook lecture.
+- **Confrontational, Conversational Tone:** Use short punchy sentences, rhetorical questions ("Sound accidental? It's not."), dry wit, and natural spoken English contractions. Make the viewer feel like they are being let in on an insider secret.
+- **Micro-to-Macro Rhythm:** Every 40–60 seconds, zoom from the frustrating human experience straight into the **3D microscopic hardware/physics mechanism** (voltage spikes, DRM chips, thermal throttling, organic pixel decay) and back out to the real dollar cost.
+- **Callback Ending:** Close every video by bringing back the exact opening scene/object and ending on one unforgettable final twist line.
