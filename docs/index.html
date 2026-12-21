@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obsidian CAD Studio — Prompt Builder</title>
+  <style>
+    :root { --bg:#0B0E14; --card:#131A26; --cyan:#00E5FF; --amber:#FFAB00; --text:#F1F5F9; --muted:#94A3B8; }
+    * { box-sizing:border-box; font-family:system-ui,-apple-system,sans-serif; }
+    body { margin:0; padding:16px; background:var(--bg); color:var(--text); }
+    .wrap { max-width:680px; margin:0 auto; }
+    h1 { font-size:1.35rem; margin:4px 0 6px; color:var(--cyan); }
+    p.sub { color:var(--muted); font-size:0.9rem; margin:0 0 16px; }
+    .card { background:var(--card); border:1px solid #243044; border-radius:14px; padding:16px; margin-bottom:14px; }
+    label { display:block; font-size:0.85rem; color:var(--cyan); margin:12px 0 6px; font-weight:600; }
+    input, select, textarea { width:100%; padding:11px; border-radius:10px; border:1px solid #334155; background:#0B0E14; color:var(--text); font-size:0.95rem; }
+    textarea { min-height:92px; resize:vertical; }
+    .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    button, a.btn { display:inline-block; width:100%; text-align:center; padding:13px; border-radius:10px; border:none; font-weight:700; font-size:0.95rem; margin-top:10px; cursor:pointer; text-decoration:none; }
+    .primary { background:var(--cyan); color:#041016; }
+    .secondary { background:#1E293B; color:var(--text); border:1px solid #334155; }
+    pre { background:#06080C; padding:12px; border-radius:10px; border:1px solid #243044; white-space:pre-wrap; font-size:0.82rem; color:#CBD5E1; overflow-x:auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Obsidian CAD Studio</h1>
+    <p class="sub">Genera il blocco <code>NEXT_BATCH.md</code> dal telefono e lancia il render su GitHub Actions.</p>
+    <div class="card">
+      <div class="row">
+        <div>
+          <label>Numero video</label>
+          <input id="count" type="number" min="1" max="10" value="5" />
+        </div>
+        <div>
+          <label>Durata target (min)</label>
+          <input id="mins" type="number" min="8" max="15" value="10" />
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label>FPS render</label>
+          <select id="fps"><option value="24" selected>24 fps (veloce/cinema)</option><option value="30">30 fps (piu fluido)</option></select>
+        </div>
+        <div>
+          <label>Genera 3 Shorts/video</label>
+          <select id="shorts"><option value="true" selected>Si (consigliato)</option><option value="false">No</option></select>
+        </div>
+      </div>
+      <label>Idee specifiche (oppure lascia AUTO)</label>
+      <textarea id="topics">AUTO</textarea>
+      <label>Note stile / hook / monetizzazione</label>
+      <textarea id="notes">Maximize retention hooks, crisp CAD cutaway visuals, high-RPM consumer tech & electronics topics, no sponsors.</textarea>
+      <button class="primary" onclick="copyCfg()">Copia testo per NEXT_BATCH.md</button>
+      <a class="btn secondary" id="ghLink" href="#" target="_blank">Apri NEXT_BATCH.md su GitHub</a>
+    </div>
+    <div class="card">
+      <label style="margin-top:0">Anteprima</label>
+      <pre id="out"></pre>
+    </div>
+  </div>
+  <script>
+    const ids = ['count','mins','fps','shorts','topics','notes'];
+    const parts = location.hostname.split('.');
+    const repo = location.pathname.split('/').filter(Boolean)[0] || 'yt-obsidian-3d-studio';
+    const user = parts[0] || '';
+    document.getElementById('ghLink').href = user ? `https://github.com/${user}/${repo}/edit/main/NEXT_BATCH.md` : 'https://github.com';
+    function build() {
+      const txt = `# PROSSIMO LOTTO DI VIDEO\n# Committa con [run] nel messaggio per avviare il render automatico.\n\nBATCH_COUNT: ${count.value}\nTARGET_MINUTES: ${mins.value}\nFPS: ${fps.value}\nRENDER_SHORTS: ${shorts.value}\nTOPICS: ${topics.value.replace(/\n+/g, ' | ').trim() || 'AUTO'}\nEXTRA_NOTES: ${notes.value.replace(/\n+/g, ' ').trim()}\n`;
+      out.textContent = txt;
+      return txt;
+    }
+    ids.forEach(id => document.getElementById(id).addEventListener('input', build));
+    function copyCfg() {
+      navigator.clipboard.writeText(build()).then(() => alert('Copiato! Incollalo in NEXT_BATCH.md e salva con [run] nel commit.'));
+    }
+    build();
+  </script>
+</body>
+</html>
