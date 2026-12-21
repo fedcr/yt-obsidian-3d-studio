@@ -237,8 +237,54 @@ TARGET LENGTH: {target_minutes} minutes (~{target_words} spoken words across 5 c
 
 Return ONLY valid JSON with keys: chapters, description, tags, pinned_comment, shorts_hooks."""
         script_data = extract_json(call_ollama(model, script_prompt, json_mode=True))
-        chapters = script_data["chapters"]
-        full_text = " ".join(c["narration"].strip() for c in chapters)
+        if isinstance(script_data, list):
+            script_data = {"chapters": script_data}
+        raw_chapters = script_data.get("chapters") or script_data.get("sections") or []
+        if isinstance(raw_chapters, dict):
+            raw_chapters = list(raw_chapters.values())
+        chapters = []
+        for idx, item in enumerate(raw_chapters):
+            if isinstance(item, str):
+                chapters.append({
+                    "chapter": f"{idx+1:02d}",
+                    "badge": "TECH",
+                    "title": f"Part {idx+1}",
+                    "stat_label": "METRIC",
+                    "stat_value": "—",
+                    "narration": item.strip(),
+                })
+            elif isinstance(item, dict):
+                narr = (
+                    item.get("narration")
+                    or item.get("script")
+                    or item.get("text")
+                    or item.get("voiceover")
+                    or item.get("content")
+                    or item.get("body")
+                    or ""
+                )
+                if isinstance(narr, list):
+                    narr = " ".join(str(x) for x in narr)
+                chapters.append({
+                    "chapter": str(item.get("chapter") or f"{idx+1:02d}"),
+                    "badge": str(item.get("badge") or item.get("tag") or "TECH"),
+                    "title": str(item.get("title") or item.get("heading") or f"Chapter {idx+1}"),
+                    "stat_label": str(item.get("stat_label") or "METRIC"),
+                    "stat_value": str(item.get("stat_value") or "—"),
+                    "narration": str(narr).strip(),
+                })
+        chapters = [c for c in chapters if c["narration"]]
+        if not chapters:
+            fallback_txt = str(script_data.get("narration") or script_data.get("script") or ep.get("angle") or ep["title"]).strip()
+            chapters = [{
+                "chapter": "01",
+                "badge": "TECH",
+                "title": ep["title"],
+                "stat_label": "ANALYSIS",
+                "stat_value": "3D",
+                "narration": fallback_txt,
+            }]
+        full_text = " ".join(c["narration"] for c in chapters)
 
         vo_mp3 = ep_dir / "vo_raw.mp3"
         bg_wav = ep_dir / "bg_pad.wav"
