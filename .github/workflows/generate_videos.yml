@@ -54,6 +54,29 @@ jobs:
           sudo apt-get install -y ffmpeg
           pip install --no-cache-dir edge-tts numpy
           cd studio && npm install --legacy-peer-deps
+      - name: Install and start local open-source AI (Ollama)
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          OLLAMA_PID=$!
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+              echo "Ollama pronto!"
+              break
+            fi
+            sleep 2
+          done
+          if ! curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
+            cat /tmp/ollama.log || true
+            exit 1
+          fi
+          if ! ollama pull qwen2.5-coder:14b; then
+            echo "Fallback su qwen2.5-coder:7b"
+            ollama pull qwen2.5-coder:7b
+            echo "OLLAMA_MODEL=qwen2.5-coder:7b" >> "$GITHUB_ENV"
+          else
+            echo "OLLAMA_MODEL=qwen2.5-coder:14b" >> "$GITHUB_ENV"
+          fi
       - name: Generate scripts, TTS, and 3D HeroModels
         id: gen
         env:
