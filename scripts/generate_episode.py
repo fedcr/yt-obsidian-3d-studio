@@ -322,13 +322,26 @@ Return ONLY valid JSON with keys: chapters, description, tags, pinned_comment, s
         generate_hero_model(model, ep["title"], ep["visual_brief"], ep_dir / "HeroModel.tsx")
 
         shorts_meta = []
-        for sh in script_data.get("shorts_hooks", [])[:3]:
-            cidx = min(len(scenes) - 1, max(0, int(sh.get("chapter_index", 0))))
+        raw_shorts = script_data.get("shorts_hooks") or script_data.get("shorts") or []
+        if isinstance(raw_shorts, dict):
+            raw_shorts = list(raw_shorts.values())
+        for si, sh in enumerate(raw_shorts[:3]):
+            if isinstance(sh, dict):
+                title_sh = str(sh.get("title") or sh.get("hook") or f"Short {si+1}").strip()
+                raw_idx = sh.get("chapter_index", sh.get("chapter", si))
+                try:
+                    cidx = int(raw_idx)
+                except Exception:
+                    cidx = si
+            else:
+                title_sh = str(sh).strip() or f"Short {si+1}"
+                cidx = si
+            cidx = min(len(scenes) - 1, max(0, cidx))
             st = scenes[cidx]["startSec"]
             en = min(scenes[cidx]["endSec"], st + 48.0)
             if en - st < 20:
                 en = min(total_dur, st + 45.0)
-            shorts_meta.append({"title": sh["title"], "startSec": round(st, 2), "endSec": round(en, 2)})
+            shorts_meta.append({"title": title_sh, "startSec": round(st, 2), "endSec": round(en, 2)})
 
         ep_payload = {
             "episodeId": ep_id,
