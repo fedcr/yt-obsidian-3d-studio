@@ -1,0 +1,659 @@
+{
+  "episodeId": "ep02",
+  "title": "The Hidden Chip That Steals Your Car's Fuel Efficiency",
+  "channelName": "Obsidian CAD Studio",
+  "thumbnailText": "HIDDEN CHIP",
+  "thumbnailSub": "100% TRUTH",
+  "fps": 24,
+  "durationSec": 38.16,
+  "durationInFrames": 915,
+  "accent": "#00E5FF",
+  "accentAlt": "#FFAB00",
+  "highlight": "#FF3D71",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 8.86,
+      "chapter": "01",
+      "badge": "TECH",
+      "title": "The Hook",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 0,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    },
+    {
+      "startSec": 8.86,
+      "endSec": 16.72,
+      "chapter": "02",
+      "badge": "TECH",
+      "title": "The Chip's Deception",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 1,
+      "explodeFactor": 0.53,
+      "accentHex": "#FFAB00"
+    },
+    {
+      "startSec": 16.72,
+      "endSec": 25.11,
+      "chapter": "03",
+      "badge": "TECH",
+      "title": "Microscale Mechanics",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 2,
+      "explodeFactor": 0.81,
+      "accentHex": "#FF3D71"
+    },
+    {
+      "startSec": 25.11,
+      "endSec": 31.72,
+      "chapter": "04",
+      "badge": "TECH",
+      "title": "Economic Implications",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 3,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    },
+    {
+      "startSec": 31.72,
+      "endSec": 38.16,
+      "chapter": "05",
+      "badge": "TECH",
+      "title": "The Final Twist",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 4,
+      "explodeFactor": 0.53,
+      "accentHex": "#FFAB00"
+    }
+  ],
+  "words": [
+    {
+      "word": "It's",
+      "start": 0.05,
+      "end": 0.353
+    },
+    {
+      "word": "a",
+      "start": 0.353,
+      "end": 0.656
+    },
+    {
+      "word": "sunny",
+      "start": 0.656,
+      "end": 0.959
+    },
+    {
+      "word": "morning.",
+      "start": 0.959,
+      "end": 1.262
+    },
+    {
+      "word": "You",
+      "start": 1.262,
+      "end": 1.498
+    },
+    {
+      "word": "fill",
+      "start": 1.498,
+      "end": 1.733
+    },
+    {
+      "word": "up",
+      "start": 1.733,
+      "end": 1.969
+    },
+    {
+      "word": "your",
+      "start": 1.969,
+      "end": 2.205
+    },
+    {
+      "word": "car",
+      "start": 2.205,
+      "end": 2.441
+    },
+    {
+      "word": "at",
+      "start": 2.441,
+      "end": 2.676
+    },
+    {
+      "word": "the",
+      "start": 2.676,
+      "end": 2.912
+    },
+    {
+      "word": "gas",
+      "start": 2.912,
+      "end": 3.148
+    },
+    {
+      "word": "station,",
+      "start": 3.148,
+      "end": 3.383
+    },
+    {
+      "word": "expecting",
+      "start": 3.383,
+      "end": 3.619
+    },
+    {
+      "word": "to",
+      "start": 3.619,
+      "end": 3.855
+    },
+    {
+      "word": "get",
+      "start": 3.855,
+      "end": 4.091
+    },
+    {
+      "word": "the",
+      "start": 4.091,
+      "end": 4.326
+    },
+    {
+      "word": "most",
+      "start": 4.326,
+      "end": 4.562
+    },
+    {
+      "word": "out",
+      "start": 4.562,
+      "end": 4.798
+    },
+    {
+      "word": "of",
+      "start": 4.798,
+      "end": 5.033
+    },
+    {
+      "word": "your",
+      "start": 5.033,
+      "end": 5.269
+    },
+    {
+      "word": "fuel.",
+      "start": 5.269,
+      "end": 5.505
+    },
+    {
+      "word": "But",
+      "start": 5.505,
+      "end": 5.737
+    },
+    {
+      "word": "is",
+      "start": 5.737,
+      "end": 5.969
+    },
+    {
+      "word": "there",
+      "start": 5.969,
+      "end": 6.201
+    },
+    {
+      "word": "more",
+      "start": 6.201,
+      "end": 6.433
+    },
+    {
+      "word": "to",
+      "start": 6.433,
+      "end": 6.665
+    },
+    {
+      "word": "it",
+      "start": 6.665,
+      "end": 6.897
+    },
+    {
+      "word": "than",
+      "start": 6.897,
+      "end": 7.129
+    },
+    {
+      "word": "meets",
+      "start": 7.129,
+      "end": 7.361
+    },
+    {
+      "word": "the",
+      "start": 7.361,
+      "end": 7.593
+    },
+    {
+      "word": "eye?",
+      "start": 7.593,
+      "end": 7.825
+    },
+    {
+      "word": "Discover",
+      "start": 7.825,
+      "end": 8.251
+    },
+    {
+      "word": "the",
+      "start": 8.251,
+      "end": 8.678
+    },
+    {
+      "word": "hidden",
+      "start": 8.678,
+      "end": 9.105
+    },
+    {
+      "word": "microchip",
+      "start": 9.105,
+      "end": 9.531
+    },
+    {
+      "word": "inside",
+      "start": 9.531,
+      "end": 9.958
+    },
+    {
+      "word": "your",
+      "start": 9.958,
+      "end": 10.385
+    },
+    {
+      "word": "car's",
+      "start": 10.385,
+      "end": 10.811
+    },
+    {
+      "word": "fuel",
+      "start": 10.811,
+      "end": 11.238
+    },
+    {
+      "word": "pump",
+      "start": 11.238,
+      "end": 11.665
+    },
+    {
+      "word": "that",
+      "start": 11.665,
+      "end": 12.091
+    },
+    {
+      "word": "subtly",
+      "start": 12.091,
+      "end": 12.518
+    },
+    {
+      "word": "reduces",
+      "start": 12.518,
+      "end": 12.945
+    },
+    {
+      "word": "fuel",
+      "start": 12.945,
+      "end": 13.371
+    },
+    {
+      "word": "efficiency.",
+      "start": 13.371,
+      "end": 13.798
+    },
+    {
+      "word": "How",
+      "start": 13.798,
+      "end": 14.0
+    },
+    {
+      "word": "does",
+      "start": 14.0,
+      "end": 14.201
+    },
+    {
+      "word": "it",
+      "start": 14.201,
+      "end": 14.403
+    },
+    {
+      "word": "work,",
+      "start": 14.403,
+      "end": 14.605
+    },
+    {
+      "word": "and",
+      "start": 14.605,
+      "end": 14.806
+    },
+    {
+      "word": "why",
+      "start": 14.806,
+      "end": 15.008
+    },
+    {
+      "word": "is",
+      "start": 15.008,
+      "end": 15.21
+    },
+    {
+      "word": "it",
+      "start": 15.21,
+      "end": 15.411
+    },
+    {
+      "word": "there?",
+      "start": 15.411,
+      "end": 15.613
+    },
+    {
+      "word": "Zoom",
+      "start": 15.613,
+      "end": 16.037
+    },
+    {
+      "word": "into",
+      "start": 16.037,
+      "end": 16.461
+    },
+    {
+      "word": "the",
+      "start": 16.461,
+      "end": 16.885
+    },
+    {
+      "word": "microscopic",
+      "start": 16.885,
+      "end": 17.309
+    },
+    {
+      "word": "world",
+      "start": 17.309,
+      "end": 17.733
+    },
+    {
+      "word": "of",
+      "start": 17.733,
+      "end": 18.157
+    },
+    {
+      "word": "the",
+      "start": 18.157,
+      "end": 18.581
+    },
+    {
+      "word": "fuel",
+      "start": 18.581,
+      "end": 19.005
+    },
+    {
+      "word": "pump's",
+      "start": 19.005,
+      "end": 19.429
+    },
+    {
+      "word": "internal",
+      "start": 19.429,
+      "end": 19.852
+    },
+    {
+      "word": "mechanisms.",
+      "start": 19.852,
+      "end": 20.276
+    },
+    {
+      "word": "See",
+      "start": 20.276,
+      "end": 20.638
+    },
+    {
+      "word": "how",
+      "start": 20.638,
+      "end": 21.0
+    },
+    {
+      "word": "the",
+      "start": 21.0,
+      "end": 21.361
+    },
+    {
+      "word": "chip",
+      "start": 21.361,
+      "end": 21.723
+    },
+    {
+      "word": "interacts",
+      "start": 21.723,
+      "end": 22.084
+    },
+    {
+      "word": "with",
+      "start": 22.084,
+      "end": 22.446
+    },
+    {
+      "word": "the",
+      "start": 22.446,
+      "end": 22.807
+    },
+    {
+      "word": "fuel",
+      "start": 22.807,
+      "end": 23.169
+    },
+    {
+      "word": "flow",
+      "start": 23.169,
+      "end": 23.531
+    },
+    {
+      "word": "and",
+      "start": 23.531,
+      "end": 23.892
+    },
+    {
+      "word": "affects",
+      "start": 23.892,
+      "end": 24.254
+    },
+    {
+      "word": "performance.",
+      "start": 24.254,
+      "end": 24.615
+    },
+    {
+      "word": "Explore",
+      "start": 24.615,
+      "end": 25.048
+    },
+    {
+      "word": "the",
+      "start": 25.048,
+      "end": 25.481
+    },
+    {
+      "word": "economic",
+      "start": 25.481,
+      "end": 25.913
+    },
+    {
+      "word": "implications",
+      "start": 25.913,
+      "end": 26.346
+    },
+    {
+      "word": "of",
+      "start": 26.346,
+      "end": 26.779
+    },
+    {
+      "word": "this",
+      "start": 26.779,
+      "end": 27.212
+    },
+    {
+      "word": "hidden",
+      "start": 27.212,
+      "end": 27.644
+    },
+    {
+      "word": "chip.",
+      "start": 27.644,
+      "end": 28.077
+    },
+    {
+      "word": "How",
+      "start": 28.077,
+      "end": 28.462
+    },
+    {
+      "word": "does",
+      "start": 28.462,
+      "end": 28.846
+    },
+    {
+      "word": "it",
+      "start": 28.846,
+      "end": 29.231
+    },
+    {
+      "word": "impact",
+      "start": 29.231,
+      "end": 29.615
+    },
+    {
+      "word": "car",
+      "start": 29.615,
+      "end": 30.0
+    },
+    {
+      "word": "manufacturers",
+      "start": 30.0,
+      "end": 30.385
+    },
+    {
+      "word": "and",
+      "start": 30.385,
+      "end": 30.769
+    },
+    {
+      "word": "consumers",
+      "start": 30.769,
+      "end": 31.154
+    },
+    {
+      "word": "alike?",
+      "start": 31.154,
+      "end": 31.538
+    },
+    {
+      "word": "Return",
+      "start": 31.538,
+      "end": 31.848
+    },
+    {
+      "word": "to",
+      "start": 31.848,
+      "end": 32.158
+    },
+    {
+      "word": "the",
+      "start": 32.158,
+      "end": 32.468
+    },
+    {
+      "word": "opening",
+      "start": 32.468,
+      "end": 32.778
+    },
+    {
+      "word": "scene",
+      "start": 32.778,
+      "end": 33.088
+    },
+    {
+      "word": "at",
+      "start": 33.088,
+      "end": 33.397
+    },
+    {
+      "word": "the",
+      "start": 33.397,
+      "end": 33.707
+    },
+    {
+      "word": "gas",
+      "start": 33.707,
+      "end": 34.017
+    },
+    {
+      "word": "station.",
+      "start": 34.017,
+      "end": 34.327
+    },
+    {
+      "word": "What's",
+      "start": 34.327,
+      "end": 34.749
+    },
+    {
+      "word": "the",
+      "start": 34.749,
+      "end": 35.171
+    },
+    {
+      "word": "ultimate",
+      "start": 35.171,
+      "end": 35.593
+    },
+    {
+      "word": "revelation",
+      "start": 35.593,
+      "end": 36.015
+    },
+    {
+      "word": "about",
+      "start": 36.015,
+      "end": 36.437
+    },
+    {
+      "word": "the",
+      "start": 36.437,
+      "end": 36.859
+    },
+    {
+      "word": "chip's",
+      "start": 36.859,
+      "end": 37.281
+    },
+    {
+      "word": "true",
+      "start": 37.281,
+      "end": 37.703
+    },
+    {
+      "word": "purpose?",
+      "start": 37.703,
+      "end": 38.125
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The hidden chip that steals your car's fuel efficiency",
+      "startSec": 0.0,
+      "endSec": 38.16
+    },
+    {
+      "title": "Microchip inside your fuel pump",
+      "startSec": 8.86,
+      "endSec": 38.16
+    },
+    {
+      "title": "Why your car's fuel efficiency is compromised",
+      "startSec": 16.72,
+      "endSec": 38.16
+    }
+  ]
+}
