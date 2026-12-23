@@ -197,7 +197,7 @@ export default HeroModel;
 def main():
     cfg = parse_kv(ROOT / "NEXT_BATCH.md")
     batch_count = int(os.environ.get("BATCH_COUNT") or cfg.get("BATCH_COUNT", "5"))
-    target_minutes = int(os.environ.get("TARGET_MINUTES") or cfg.get("TARGET_MINUTES", "10"))
+    target_minutes = float(os.environ.get("TARGET_MINUTES") or cfg.get("TARGET_MINUTES", "10"))
     fps = int(os.environ.get("FPS") or cfg.get("FPS", "24"))
     custom_topics = (os.environ.get("CUSTOM_TOPICS") or cfg.get("TOPICS", "AUTO")).strip()
     extra_notes = cfg.get("EXTRA_NOTES", "")
