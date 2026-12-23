@@ -1,0 +1,11 @@
+=== ep04 ===
+PRIMARY TITLE: How Electric Car Regenerative Braking Really Works
+
+--- DESCRIPTION ---
+Electric cars use regenerative braking to extend their range. But how does it work? Dive into the complex interplay between electric motors, battery packs, and regenerative braking systems. Visualize the energy flow and efficiency gains during regenerative braking.
+
+CHAPTERS:
+00:00:00 How Electric Car Regenerative Braking Really Works
+
+TAGS: Electric Car, Regenerative Braking, Electric Motors, Battery Pack, Energy Flow, Efficiency, How It Works, Engineering, Tech Breakdown, Hidden Tech
+PINNED COMMENT: What hidden engineering secrets are you curious about? Let's discuss!

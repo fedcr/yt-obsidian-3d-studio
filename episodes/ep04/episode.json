@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep04",
+  "title": "How Electric Car Regenerative Braking Really Works",
+  "channelName": "Obsidian CAD Studio",
+  "thumbnailText": "UNCOVER THE TRUTH",
+  "thumbnailSub": "Regenerative Braking Explained",
+  "fps": 24,
+  "durationSec": 2.14,
+  "durationInFrames": 51,
+  "accent": "#00E5FF",
+  "accentAlt": "#FFAB00",
+  "highlight": "#FF3D71",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.14,
+      "chapter": "01",
+      "badge": "TECH",
+      "title": "How Electric Car Regenerative Braking Really Works",
+      "statLabel": "ANALYSIS",
+      "statValue": "3D",
+      "cameraPreset": 0,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    }
+  ],
+  "words": [
+    {
+      "word": "second-person",
+      "start": 0.05,
+      "end": 1.065
+    },
+    {
+      "word": "investigative",
+      "start": 1.065,
+      "end": 2.079
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Regenerative Braking: The Energy Trick",
+      "startSec": 0.0,
+      "endSec": 2.14
+    },
+    {
+      "title": "The Motor's Secret",
+      "startSec": 0.0,
+      "endSec": 2.14
+    },
+    {
+      "title": "Battery Power Gain",
+      "startSec": 0.0,
+      "endSec": 2.14
+    }
+  ]
+}
