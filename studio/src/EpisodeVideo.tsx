@@ -82,18 +82,21 @@ const CleanSubtitles: React.FC<{words: WordTiming[]; sec: number; vertical?: boo
   );
 };
 
-export const EpisodeVideo: React.FC<{data: EpisodeData; mode?: 'long' | 'short'; startSec?: number; endSec?: number}> = ({
-  data,
+export const EpisodeVideo: React.FC<{data?: EpisodeData; mode?: 'long' | 'short'; startSec?: number; endSec?: number}> = ({
+  data: rawData,
   mode = 'long',
   startSec = 0,
   endSec,
 }) => {
   const frame = useCurrentFrame();
+  const data = (rawData ?? ({} as EpisodeData)) as EpisodeData;
+  const scenes = Array.isArray(data.scenes) && data.scenes.length > 0 ? data.scenes : [{chapter:'01',badge:'TRAP',title:data.title||'Teardown',statLabel:'SPEC',statValue:'100W',startSec:0,endSec:9999,explodeFactor:0.4,cameraPreset:0}];
+
   const {fps, width, height} = useVideoConfig();
   const vertical = height > width;
   const relSec = frame / fps;
   const absSec = startSec + relSec;
-  const {scene, index} = pickActiveScene(data.scenes, absSec);
+  const {scene, index} = pickActiveScene(scenes, absSec);
 
   const sceneDur = Math.max(0.01, scene.endSec - scene.startSec);
   const progress = Math.min(1, Math.max(0, (absSec - scene.startSec) / sceneDur));

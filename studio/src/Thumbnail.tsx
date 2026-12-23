@@ -2,7 +2,16 @@ import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {EpisodeData} from './types';
 
-export const Thumbnail: React.FC<{data: EpisodeData}> = ({data}) => {
+type ThumbnailProps = {
+  data?: Partial<EpisodeData>;
+} & Partial<EpisodeData>;
+
+export const Thumbnail: React.FC<ThumbnailProps> = (props) => {
+  const raw = (props?.data && typeof props.data === 'object' ? props.data : props) ?? {};
+  const title = raw.title || 'USB-C CABLE TRAP';
+  const badge = raw.thumbnailText || 'HIDDEN TRAP';
+  const sub = raw.thumbnailSub || 'WHITE EDITORIAL TEARDOWN';
+
   return (
     <AbsoluteFill
       style={{
@@ -25,7 +34,7 @@ export const Thumbnail: React.FC<{data: EpisodeData}> = ({data}) => {
           borderRadius: 8,
         }}
       >
-        {data.thumbnailText || 'HIDDEN TRAP'}
+        {badge}
       </div>
 
       <div
@@ -36,9 +45,9 @@ export const Thumbnail: React.FC<{data: EpisodeData}> = ({data}) => {
           backgroundColor: '#F8FAFC',
         }}
       >
-        <div style={{fontSize: 74, fontWeight: 950, lineHeight: 1.05, color: '#111827'}}>{data.title}</div>
+        <div style={{fontSize: 74, fontWeight: 950, lineHeight: 1.05, color: '#111827'}}>{title}</div>
         <div style={{marginTop: 20, fontSize: 32, fontWeight: 800, color: '#DC2626'}}>
-          {data.thumbnailSub || 'WHITE EDITORIAL TEARDOWN'}
+          {sub}
         </div>
       </div>
     </AbsoluteFill>
