@@ -1,0 +1,489 @@
+{
+  "episodeId": "ep03",
+  "title": "The Silent Killer Inside Your Electric Vehicle's Battery",
+  "channelName": "Obsidian CAD Studio",
+  "thumbnailText": "HIDDEN CHIP",
+  "thumbnailSub": "100MILE TRAP",
+  "fps": 24,
+  "durationSec": 32.09,
+  "durationInFrames": 770,
+  "accent": "#00E5FF",
+  "accentAlt": "#FFAB00",
+  "highlight": "#FF3D71",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 8.32,
+      "chapter": "01",
+      "badge": "TECH",
+      "title": "The Hook",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 0,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    },
+    {
+      "startSec": 8.32,
+      "endSec": 13.32,
+      "chapter": "02",
+      "badge": "TECH",
+      "title": "The Trap",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 1,
+      "explodeFactor": 0.53,
+      "accentHex": "#FFAB00"
+    },
+    {
+      "startSec": 13.32,
+      "endSec": 18.58,
+      "chapter": "03",
+      "badge": "TECH",
+      "title": "Microscopic Mechanism",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 2,
+      "explodeFactor": 0.81,
+      "accentHex": "#FF3D71"
+    },
+    {
+      "startSec": 18.58,
+      "endSec": 24.58,
+      "chapter": "04",
+      "badge": "TECH",
+      "title": "Energy Pulse Animation",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 3,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    },
+    {
+      "startSec": 24.58,
+      "endSec": 32.09,
+      "chapter": "05",
+      "badge": "TECH",
+      "title": "Callback Ending",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 4,
+      "explodeFactor": 0.53,
+      "accentHex": "#FFAB00"
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.05,
+      "end": 0.398
+    },
+    {
+      "word": "just",
+      "start": 0.398,
+      "end": 0.747
+    },
+    {
+      "word": "plugged",
+      "start": 0.747,
+      "end": 1.095
+    },
+    {
+      "word": "in",
+      "start": 1.095,
+      "end": 1.444
+    },
+    {
+      "word": "your",
+      "start": 1.444,
+      "end": 1.792
+    },
+    {
+      "word": "electric",
+      "start": 1.792,
+      "end": 2.141
+    },
+    {
+      "word": "vehicle's",
+      "start": 2.141,
+      "end": 2.489
+    },
+    {
+      "word": "battery,",
+      "start": 2.489,
+      "end": 2.838
+    },
+    {
+      "word": "expecting",
+      "start": 2.838,
+      "end": 3.186
+    },
+    {
+      "word": "a",
+      "start": 3.186,
+      "end": 3.535
+    },
+    {
+      "word": "smooth",
+      "start": 3.535,
+      "end": 3.883
+    },
+    {
+      "word": "charge...",
+      "start": 3.883,
+      "end": 4.232
+    },
+    {
+      "word": "little",
+      "start": 4.232,
+      "end": 4.58
+    },
+    {
+      "word": "do",
+      "start": 4.58,
+      "end": 4.929
+    },
+    {
+      "word": "you",
+      "start": 4.929,
+      "end": 5.277
+    },
+    {
+      "word": "know,",
+      "start": 5.277,
+      "end": 5.625
+    },
+    {
+      "word": "there's",
+      "start": 5.625,
+      "end": 5.974
+    },
+    {
+      "word": "a",
+      "start": 5.974,
+      "end": 6.322
+    },
+    {
+      "word": "silent",
+      "start": 6.322,
+      "end": 6.671
+    },
+    {
+      "word": "killer",
+      "start": 6.671,
+      "end": 7.019
+    },
+    {
+      "word": "inside.",
+      "start": 7.019,
+      "end": 7.368
+    },
+    {
+      "word": "The",
+      "start": 7.368,
+      "end": 7.729
+    },
+    {
+      "word": "killer",
+      "start": 7.729,
+      "end": 8.091
+    },
+    {
+      "word": "is",
+      "start": 8.091,
+      "end": 8.452
+    },
+    {
+      "word": "microscopic,",
+      "start": 8.452,
+      "end": 8.814
+    },
+    {
+      "word": "a",
+      "start": 8.814,
+      "end": 9.175
+    },
+    {
+      "word": "tiny",
+      "start": 9.175,
+      "end": 9.536
+    },
+    {
+      "word": "spike",
+      "start": 9.536,
+      "end": 9.898
+    },
+    {
+      "word": "that",
+      "start": 9.898,
+      "end": 10.259
+    },
+    {
+      "word": "can",
+      "start": 10.259,
+      "end": 10.621
+    },
+    {
+      "word": "destroy",
+      "start": 10.621,
+      "end": 10.982
+    },
+    {
+      "word": "your",
+      "start": 10.982,
+      "end": 11.344
+    },
+    {
+      "word": "battery",
+      "start": 11.344,
+      "end": 11.705
+    },
+    {
+      "word": "over",
+      "start": 11.705,
+      "end": 12.066
+    },
+    {
+      "word": "time.",
+      "start": 12.066,
+      "end": 12.428
+    },
+    {
+      "word": "These",
+      "start": 12.428,
+      "end": 12.883
+    },
+    {
+      "word": "dendrite",
+      "start": 12.883,
+      "end": 13.338
+    },
+    {
+      "word": "needles",
+      "start": 13.338,
+      "end": 13.793
+    },
+    {
+      "word": "form",
+      "start": 13.793,
+      "end": 14.247
+    },
+    {
+      "word": "deep",
+      "start": 14.247,
+      "end": 14.702
+    },
+    {
+      "word": "inside",
+      "start": 14.702,
+      "end": 15.157
+    },
+    {
+      "word": "the",
+      "start": 15.157,
+      "end": 15.612
+    },
+    {
+      "word": "battery",
+      "start": 15.612,
+      "end": 16.067
+    },
+    {
+      "word": "cells,",
+      "start": 16.067,
+      "end": 16.522
+    },
+    {
+      "word": "creating",
+      "start": 16.522,
+      "end": 16.977
+    },
+    {
+      "word": "a",
+      "start": 16.977,
+      "end": 17.432
+    },
+    {
+      "word": "hidden",
+      "start": 17.432,
+      "end": 17.886
+    },
+    {
+      "word": "danger.",
+      "start": 17.886,
+      "end": 18.341
+    },
+    {
+      "word": "Smooth",
+      "start": 18.341,
+      "end": 18.843
+    },
+    {
+      "word": "exploded",
+      "start": 18.843,
+      "end": 19.344
+    },
+    {
+      "word": "views",
+      "start": 19.344,
+      "end": 19.845
+    },
+    {
+      "word": "and",
+      "start": 19.845,
+      "end": 20.347
+    },
+    {
+      "word": "animated",
+      "start": 20.347,
+      "end": 20.848
+    },
+    {
+      "word": "energy",
+      "start": 20.848,
+      "end": 21.35
+    },
+    {
+      "word": "pulses",
+      "start": 21.35,
+      "end": 21.851
+    },
+    {
+      "word": "reveal",
+      "start": 21.851,
+      "end": 22.352
+    },
+    {
+      "word": "the",
+      "start": 22.352,
+      "end": 22.854
+    },
+    {
+      "word": "buildup",
+      "start": 22.854,
+      "end": 23.355
+    },
+    {
+      "word": "of",
+      "start": 23.355,
+      "end": 23.856
+    },
+    {
+      "word": "these",
+      "start": 23.856,
+      "end": 24.358
+    },
+    {
+      "word": "microscopic",
+      "start": 24.358,
+      "end": 24.859
+    },
+    {
+      "word": "spikes.",
+      "start": 24.859,
+      "end": 25.361
+    },
+    {
+      "word": "Back",
+      "start": 25.361,
+      "end": 25.754
+    },
+    {
+      "word": "to",
+      "start": 25.754,
+      "end": 26.148
+    },
+    {
+      "word": "the",
+      "start": 26.148,
+      "end": 26.542
+    },
+    {
+      "word": "battery,",
+      "start": 26.542,
+      "end": 26.936
+    },
+    {
+      "word": "where",
+      "start": 26.936,
+      "end": 27.33
+    },
+    {
+      "word": "the",
+      "start": 27.33,
+      "end": 27.723
+    },
+    {
+      "word": "silent",
+      "start": 27.723,
+      "end": 28.117
+    },
+    {
+      "word": "killer",
+      "start": 28.117,
+      "end": 28.511
+    },
+    {
+      "word": "continues",
+      "start": 28.511,
+      "end": 28.905
+    },
+    {
+      "word": "to",
+      "start": 28.905,
+      "end": 29.299
+    },
+    {
+      "word": "grow,",
+      "start": 29.299,
+      "end": 29.692
+    },
+    {
+      "word": "potentially",
+      "start": 29.692,
+      "end": 30.086
+    },
+    {
+      "word": "ruining",
+      "start": 30.086,
+      "end": 30.48
+    },
+    {
+      "word": "your",
+      "start": 30.48,
+      "end": 30.874
+    },
+    {
+      "word": "electric",
+      "start": 30.874,
+      "end": 31.268
+    },
+    {
+      "word": "vehicle's",
+      "start": 31.268,
+      "end": 31.661
+    },
+    {
+      "word": "performance.",
+      "start": 31.661,
+      "end": 32.055
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The Silent Killer",
+      "startSec": 0.0,
+      "endSec": 32.09
+    },
+    {
+      "title": "Microscopic Spikes",
+      "startSec": 8.32,
+      "endSec": 32.09
+    },
+    {
+      "title": "Energy Pulse",
+      "startSec": 13.32,
+      "endSec": 32.09
+    }
+  ]
+}

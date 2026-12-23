@@ -1,0 +1,15 @@
+=== ep03 ===
+PRIMARY TITLE: The Silent Killer Inside Your Electric Vehicle's Battery
+
+--- DESCRIPTION ---
+Uncover the silent killer inside your electric vehicle's battery. Explore the microscopic dendrite needles that can destroy your battery over time. Dive into the procedural 3D model with detailed cutaways and animated energy pulses. Don't let the silent killer ruin your EV's performance.
+
+CHAPTERS:
+00:00:00 The Hook
+00:00:08 The Trap
+00:00:13 Microscopic Mechanism
+00:00:18 Energy Pulse Animation
+00:00:24 Callback Ending
+
+TAGS: electric vehicle, battery, lithium-ion, dendrite needles, hidden killer, microscopic, 3D model, exploded views, energy pulses, silent killer, EV performance, battery safety, hidden danger, microscopic spikes, 3D animation, technical breakdown, consumer trap, hidden chip, economics, consumer electronics
+PINNED COMMENT: How many of you have experienced battery issues in your electric vehicle? Share your experiences in the comments!
