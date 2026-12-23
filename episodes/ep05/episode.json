@@ -1,0 +1,116 @@
+{
+  "episodeId": "ep05",
+  "title": "Why Your Electric Vehicle's Range Drops Suddenly",
+  "channelName": "Obsidian CAD Studio",
+  "thumbnailText": "RANGE SAPPING SECRET",
+  "thumbnailSub": "Why Your EV Suddenly Loses Power",
+  "fps": 24,
+  "durationSec": 6.14,
+  "durationInFrames": 147,
+  "accent": "#00E5FF",
+  "accentAlt": "#FFAB00",
+  "highlight": "#FF3D71",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 6.14,
+      "chapter": "01",
+      "badge": "TECH",
+      "title": "Why Your Electric Vehicle's Range Drops Suddenly",
+      "statLabel": "ANALYSIS",
+      "statValue": "3D",
+      "cameraPreset": 0,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    }
+  ],
+  "words": [
+    {
+      "word": "Exploring",
+      "start": 0.05,
+      "end": 0.481
+    },
+    {
+      "word": "the",
+      "start": 0.481,
+      "end": 0.912
+    },
+    {
+      "word": "hidden",
+      "start": 0.912,
+      "end": 1.343
+    },
+    {
+      "word": "electronic",
+      "start": 1.343,
+      "end": 1.773
+    },
+    {
+      "word": "and",
+      "start": 1.773,
+      "end": 2.204
+    },
+    {
+      "word": "mechanical",
+      "start": 2.204,
+      "end": 2.635
+    },
+    {
+      "word": "reasons",
+      "start": 2.635,
+      "end": 3.066
+    },
+    {
+      "word": "behind",
+      "start": 3.066,
+      "end": 3.497
+    },
+    {
+      "word": "sudden",
+      "start": 3.497,
+      "end": 3.928
+    },
+    {
+      "word": "range",
+      "start": 3.928,
+      "end": 4.358
+    },
+    {
+      "word": "loss",
+      "start": 4.358,
+      "end": 4.789
+    },
+    {
+      "word": "in",
+      "start": 4.789,
+      "end": 5.22
+    },
+    {
+      "word": "electric",
+      "start": 5.22,
+      "end": 5.651
+    },
+    {
+      "word": "vehicles.",
+      "start": 5.651,
+      "end": 6.082
+    }
+  ],
+  "shorts": [
+    {
+      "title": "EV RANGE TRAP",
+      "startSec": 0.0,
+      "endSec": 6.14
+    },
+    {
+      "title": "BATTERY DEGRADATION",
+      "startSec": 0.0,
+      "endSec": 6.14
+    },
+    {
+      "title": "THERMAL THROTTLING",
+      "startSec": 0.0,
+      "endSec": 6.14
+    }
+  ]
+}

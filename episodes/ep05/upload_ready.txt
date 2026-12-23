@@ -1,0 +1,11 @@
+=== ep05 ===
+PRIMARY TITLE: Why Your Electric Vehicle's Range Drops Suddenly
+
+--- DESCRIPTION ---
+Discover the hidden electronic and mechanical reasons behind sudden range loss in electric vehicles. Visualize the thermal throttling effects and battery degradation mechanisms with procedural 3D models of EV battery cells, motor systems, and electrical control units.
+
+CHAPTERS:
+00:00:00 Why Your Electric Vehicle's Range Drops Suddenly
+
+TAGS: Electric Vehicle, EV Range, Thermal Throttling, Battery Degradation, EV Maintenance, Engineering, Electronics, Mechanics
+PINNED COMMENT: Why do you think EV range drops suddenly? Share your experiences in the comments!
