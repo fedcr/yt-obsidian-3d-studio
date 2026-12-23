@@ -1,208 +1,254 @@
-import React, {useLayoutEffect} from 'react';
-import {AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {ThreeCanvas} from '@remotion/three';
-import {useThree} from '@react-three/fiber';
+import React from 'react';
+import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import ActiveHero from './episodes/ActiveHero';
-import {RenderProps, SceneCue} from './types';
+import {EpisodeData, WordTiming} from './types';
 
-const CameraRig: React.FC<{progress: number; preset: number; explode: number; shortMode?: boolean}> = ({
-  progress,
-  preset,
-  explode,
-  shortMode,
-}) => {
-  const {camera} = useThree();
-  useLayoutEffect(() => {
-    const baseDist = shortMode ? 6.6 : 5.6;
-    const angle = progress * Math.PI * 0.8 + (preset % 5) * 1.15;
-    const elev = 2.0 + Math.sin(progress * Math.PI * 2 + preset) * 0.75 + explode * 0.65;
-    const radius = baseDist - explode * 0.4;
-    camera.position.set(Math.cos(angle) * radius, elev, Math.sin(angle) * radius);
-    camera.lookAt(0, explode * 0.25, 0);
-    camera.updateMatrixWorld();
-  }, [camera, progress, preset, explode, shortMode]);
-  return null;
-};
+const WHITE = '#FFFFFF';
+const INK = '#111827';
+const MUTED = '#4B5563';
+const RED = '#DC2626';
+const BLUE = '#0284C7';
 
-const getActiveScene = (scenes: SceneCue[], sec: number): SceneCue => {
-  for (let i = scenes.length - 1; i >= 0; i--) {
-    if (sec >= scenes[i].startSec) return scenes[i];
+function pickActiveScene(scenes: EpisodeData['scenes'], sec: number) {
+  for (let i = 0; i < scenes.length; i++) {
+    if (sec >= scenes[i].startSec && sec < scenes[i].endSec) {
+      return {scene: scenes[i], index: i};
+    }
   }
-  return scenes[0] || {
-    startSec: 0,
-    endSec: 60,
-    chapter: '01',
-    badge: 'ANALYSIS',
-    title: 'Inside The Hardware',
-    statLabel: 'EFFICIENCY',
-    statValue: '94.2%',
-    cameraPreset: 0,
-    explodeFactor: 0.4,
-    accentHex: '#00E5FF',
-  };
-};
+  const last = Math.max(0, scenes.length - 1);
+  return {scene: scenes[last], index: last};
+}
 
-export const EpisodeVideo: React.FC<RenderProps> = (props) => {
-  const frame = useCurrentFrame();
-  const {fps, width, height, durationInFrames} = useVideoConfig();
-  const sec = frame / fps;
-  const progress = Math.min(1, frame / Math.max(1, durationInFrames - 1));
-  const scene = getActiveScene(props.scenes, sec);
-  const sceneSpan = Math.max(1, scene.endSec - scene.startSec);
-  const localT = Math.min(1, Math.max(0, (sec - scene.startSec) / sceneSpan));
-  const explode = interpolate(localT, [0, 0.25, 0.8, 1], [0.15, scene.explodeFactor, scene.explodeFactor, 0.3], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
-
-  const windowWords = props.words.filter((w) => w.end >= sec - 0.15 && w.start <= sec + 1.6).slice(0, 7);
-  const bgGrid = {
-    backgroundImage:
-      'linear-gradient(rgba(0,229,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,229,255,0.06) 1px, transparent 1px)',
-    backgroundSize: '56px 56px',
-  };
+const CleanSubtitles: React.FC<{words: WordTiming[]; sec: number; vertical?: boolean}> = ({
+  words,
+  sec,
+  vertical = false,
+}) => {
+  if (!words || words.length === 0) return null;
+  let activeIdx = 0;
+  for (let i = 0; i < words.length; i++) {
+    if (words[i].start <= sec) activeIdx = i;
+    else break;
+  }
+  const start = Math.max(0, activeIdx - 1);
+  const chunk = words.slice(start, Math.min(words.length, start + 4));
 
   return (
-    <AbsoluteFill style={{backgroundColor: '#0B0E14', fontFamily: "'Inter', 'Liberation Sans', sans-serif", color: '#F1F5F9'}}>
-      <AbsoluteFill style={bgGrid} />
-      <AbsoluteFill
+    <div
+      style={{
+        position: 'absolute',
+        left: vertical ? 32 : 110,
+        right: vertical ? 32 : 110,
+        bottom: vertical ? 170 : 42,
+        display: 'flex',
+        justifyContent: 'center',
+        pointerEvents: 'none',
+      }}
+    >
+      <div
         style={{
-          background: `radial-gradient(circle at 55% 48%, ${scene.accentHex}22 0%, rgba(11,14,20,0.92) 68%)`,
+          backgroundColor: WHITE,
+          border: '3px solid #111827',
+          boxShadow: '8px 8px 0px #111827',
+          borderRadius: 12,
+          padding: vertical ? '14px 22px' : '10px 24px',
+          display: 'flex',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          gap: 10,
         }}
-      />
+      >
+        {chunk.map((w, idx) => {
+          const isCurrent = start + idx === activeIdx;
+          return (
+            <span
+              key={`${w.start}-${idx}`}
+              style={{
+                fontFamily: 'Inter, system-ui, -apple-system, sans-serif',
+                fontSize: vertical ? 44 : 34,
+                fontWeight: isCurrent ? 900 : 700,
+                color: isCurrent ? WHITE : INK,
+                backgroundColor: isCurrent ? RED : 'transparent',
+                padding: isCurrent ? '2px 10px' : '2px 4px',
+                borderRadius: 6,
+              }}
+            >
+              {w.word}
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
 
-      {props.audioFile ? <Audio src={staticFile(props.audioFile)} /> : null}
+export const EpisodeVideo: React.FC<{data: EpisodeData; mode?: 'long' | 'short'; startSec?: number; endSec?: number}> = ({
+  data,
+  mode = 'long',
+  startSec = 0,
+  endSec,
+}) => {
+  const frame = useCurrentFrame();
+  const {fps, width, height} = useVideoConfig();
+  const vertical = height > width;
+  const relSec = frame / fps;
+  const absSec = startSec + relSec;
+  const {scene, index} = pickActiveScene(data.scenes, absSec);
 
-      <AbsoluteFill>
-        <ThreeCanvas width={width} height={height} camera={{position: [4.8, 2.5, 4.8], fov: 40}} gl={{antialias: true}}>
-          <ambientLight intensity={0.48} />
-          <hemisphereLight args={['#B8ECFF', '#090D16', 0.9]} />
-          <directionalLight position={[6, 9, 6]} intensity={2.2} color="#FFFFFF" />
-          <directionalLight position={[-6, 4, -5]} intensity={1.3} color={props.accent} />
-          <pointLight position={[0, 3.2, -3.5]} intensity={2.4} color={props.accentAlt} distance={14} />
-          <pointLight position={[3.5, -1, 3.5]} intensity={1.6} color={props.highlight} distance={12} />
-          <CameraRig progress={progress} preset={scene.cameraPreset} explode={explode} shortMode={props.shortMode} />
-          <ActiveHero progress={progress} explode={explode} accent={props.accent} accentAlt={props.accentAlt} highlight={props.highlight} />
-        </ThreeCanvas>
-      </AbsoluteFill>
+  const sceneDur = Math.max(0.01, scene.endSec - scene.startSec);
+  const progress = Math.min(1, Math.max(0, (absSec - scene.startSec) / sceneDur));
+  const explode = Math.min(1, Math.max(0, (scene.explodeFactor ?? 0.45) * (0.35 + 0.65 * Math.sin(progress * Math.PI))));
 
-      {/* Top HUD */}
+  const template = index % 3;
+
+  return (
+    <AbsoluteFill
+      style={{
+        backgroundColor: WHITE,
+        color: INK,
+        fontFamily: 'Inter, system-ui, -apple-system, sans-serif',
+      }}
+    >
+      {/* Header editoriale chiaro */}
       <div
         style={{
           position: 'absolute',
-          top: props.shortMode ? 72 : 34,
-          left: props.shortMode ? 48 : 48,
-          right: props.shortMode ? 48 : 48,
+          top: vertical ? 44 : 28,
+          left: vertical ? 32 : 52,
+          right: vertical ? 32 : 52,
           display: 'flex',
           justifyContent: 'space-between',
-          alignItems: 'flex-start',
+          alignItems: 'center',
+          borderBottom: '2px dashed #CBD5E1',
+          paddingBottom: 14,
+        }}
+      >
+        <div style={{display: 'flex', alignItems: 'center', gap: 14}}>
+          <span
+            style={{
+              backgroundColor: RED,
+              color: WHITE,
+              fontWeight: 900,
+              fontSize: vertical ? 24 : 18,
+              padding: '5px 12px',
+              borderRadius: 6,
+            }}
+          >
+            {scene.badge || 'TRAP'}
+          </span>
+          <span style={{fontSize: vertical ? 28 : 24, fontWeight: 800}}>{scene.title}</span>
+        </div>
+        <div style={{fontSize: vertical ? 22 : 18, fontWeight: 800, color: MUTED}}>
+          {scene.statLabel}: <span style={{color: RED}}>{scene.statValue}</span>
+        </div>
+      </div>
+
+      {/* Corpo centrale: alterna card notifica/confronto e inserto 3D chiaro */}
+      <div
+        style={{
+          position: 'absolute',
+          top: vertical ? 140 : 104,
+          bottom: vertical ? 300 : 128,
+          left: vertical ? 32 : 52,
+          right: vertical ? 32 : 52,
+          display: 'flex',
+          flexDirection: vertical ? 'column' : 'row',
+          gap: 28,
+          alignItems: 'stretch',
         }}
       >
         <div
           style={{
-            background: 'rgba(13,19,30,0.78)',
-            border: `1px solid ${scene.accentHex}66`,
-            borderRadius: 12,
-            padding: props.shortMode ? '14px 20px' : '12px 18px',
-            maxWidth: props.shortMode ? 680 : 620,
-          }}
-        >
-          <div style={{fontFamily: "'JetBrains Mono', 'DejaVu Sans Mono', monospace", fontSize: props.shortMode ? 22 : 15, letterSpacing: 2, color: scene.accentHex, fontWeight: 700}}>
-            CH {scene.chapter} · {scene.badge}
-          </div>
-          <div style={{fontSize: props.shortMode ? 36 : 26, fontWeight: 800, marginTop: 4, lineHeight: 1.15}}>
-            {scene.title}
-          </div>
-        </div>
-
-        <div
-          style={{
-            background: 'rgba(13,19,30,0.82)',
-            border: '1px solid rgba(255,171,0,0.55)',
-            borderRadius: 12,
-            padding: props.shortMode ? '14px 20px' : '10px 18px',
-            textAlign: 'right',
-          }}
-        >
-          <div style={{fontFamily: "'JetBrains Mono', 'DejaVu Sans Mono', monospace", fontSize: props.shortMode ? 18 : 13, color: '#94A3B8', letterSpacing: 1.5}}>
-            {scene.statLabel}
-          </div>
-          <div style={{fontFamily: "'JetBrains Mono', 'DejaVu Sans Mono', monospace", fontSize: props.shortMode ? 40 : 28, fontWeight: 800, color: '#FFAB00'}}>
-            {scene.statValue}
-          </div>
-        </div>
-      </div>
-
-      {/* Captions */}
-      {windowWords.length > 0 && (
-        <div
-          style={{
-            position: 'absolute',
-            bottom: props.shortMode ? 280 : 68,
-            left: 56,
-            right: 56,
+            flex: vertical ? '0 0 auto' : '0 0 42%',
             display: 'flex',
+            flexDirection: 'column',
             justifyContent: 'center',
-            flexWrap: 'wrap',
-            gap: props.shortMode ? 12 : 10,
+            gap: 20,
           }}
         >
+          {/* Card stile notifica / avviso */}
           <div
             style={{
-              background: 'rgba(6,9,15,0.84)',
-              border: '1px solid rgba(148,163,184,0.28)',
+              backgroundColor: '#F8FAFC',
+              border: '2px solid #E2E8F0',
+              borderLeft: `8px solid ${BLUE}`,
               borderRadius: 16,
-              padding: props.shortMode ? '18px 28px' : '12px 24px',
-              display: 'flex',
-              flexWrap: 'wrap',
-              justifyContent: 'center',
-              gap: props.shortMode ? 12 : 10,
+              padding: 24,
+              boxShadow: '0 10px 24px rgba(15, 23, 42, 0.08)',
             }}
           >
-            {windowWords.map((w, idx) => {
-              const active = sec >= w.start - 0.04 && sec <= w.end + 0.08;
-              return (
-                <span
-                  key={`${w.word}-${idx}`}
-                  style={{
-                    fontSize: props.shortMode ? 52 : 34,
-                    fontWeight: active ? 900 : 700,
-                    color: active ? '#00E5FF' : '#F1F5F9',
-                    textTransform: props.shortMode ? 'uppercase' : 'none',
-                  }}
-                >
-                  {w.word}
-                </span>
-              );
-            })}
+            <div style={{fontSize: 16, fontWeight: 800, color: BLUE}}>SYSTEM ALERT · NOW</div>
+            <div style={{fontSize: 28, fontWeight: 900, marginTop: 6}}>{data.title}</div>
+            <div style={{fontSize: 18, color: MUTED, marginTop: 6}}>
+              {template === 0
+                ? 'Hidden throttling detected under load.'
+                : template === 1
+                  ? 'Spec sheet promise vs real-world output.'
+                  : 'Component degradation over repeated cycles.'}
+            </div>
+          </div>
+
+          {/* Callout tratteggiato con barra rossa */}
+          <div
+            style={{
+              border: '2px dashed #94A3B8',
+              borderRadius: 14,
+              padding: 20,
+              backgroundColor: WHITE,
+            }}
+          >
+            <span
+              style={{
+                backgroundColor: RED,
+                color: WHITE,
+                fontWeight: 900,
+                fontSize: 22,
+                padding: '2px 10px',
+                letterSpacing: '0.06em',
+              }}
+            >
+              CH {scene.chapter}
+            </span>
+            <div style={{marginTop: 12, fontSize: 20, fontWeight: 700, color: INK}}>
+              {data.thumbnailSub || 'HARDWARE BREAKDOWN'}
+            </div>
           </div>
         </div>
-      )}
 
-      {props.shortMode && progress > 0.88 && (
+        {/* Inserto 3D su sfondo chiaro */}
         <div
           style={{
-            position: 'absolute',
-            bottom: 130,
-            left: 60,
-            right: 60,
-            textAlign: 'center',
-            background: '#00E5FF',
-            color: '#051016',
-            fontWeight: 900,
-            fontSize: 34,
-            padding: '18px 24px',
-            borderRadius: 14,
+            flex: 1,
+            position: 'relative',
+            borderRadius: 18,
+            border: '2px solid #CBD5E1',
+            backgroundColor: '#F1F5F9',
+            overflow: 'hidden',
           }}
         >
-          {props.ctaText || 'WATCH THE FULL 3D BREAKDOWN ↓'}
+          <ActiveHero
+            progress={progress}
+            explode={explode}
+            accent={RED}
+            accentAlt="#111827"
+            highlight={BLUE}
+            cameraPreset={scene.cameraPreset ?? index}
+          />
         </div>
-      )}
-
-      {/* Progress Bar */}
-      <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: 6, background: '#1E293B'}}>
-        <div style={{width: `${progress * 100}%`, height: '100%', background: `linear-gradient(90deg, ${props.accent}, ${props.accentAlt})`}} />
       </div>
+
+      <CleanSubtitles words={data.words} sec={absSec} vertical={vertical} />
+
+      {mode === 'long' ? (
+        <Audio src={staticFile(`episodes/${data.episodeId}/master.mp3`)} />
+      ) : (
+        <Sequence from={0} durationInFrames={Math.max(1, Math.round(((endSec ?? startSec + 45) - startSec) * fps))}>
+          <Audio
+            src={staticFile(`episodes/${data.episodeId}/master.mp3`)}
+            startFrom={Math.round(startSec * fps)}
+          />
+        </Sequence>
+      )}
     </AbsoluteFill>
   );
 };
