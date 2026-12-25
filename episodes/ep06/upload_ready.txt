@@ -1,0 +1,15 @@
+=== ep06 ===
+PRIMARY TITLE: Why Your Electric Vehicle's Battery Suddenly Dies: The Hidden Li-ion Dendrite Menace
+
+--- DESCRIPTION ---
+Why does your electric vehicle's battery suddenly die? Inside the hidden dangers of Li-ion dendrites. Learn how these microscopic spikes can cause battery failure and discover how to keep your EV running smoothly. #EV #BatteryTech #Li-ionDendrites
+
+CHAPTERS:
+00:00:00 The Hook
+00:00:07 The Trap
+00:00:15 The Mechanism
+00:00:22 The Impact
+00:00:30 The Final Twist
+
+TAGS: EV, BatteryTech, Li-ionDendrites, ElectricVehicle, BatterySafety, HiddenDanger
+PINNED COMMENT: What's the most surprising thing you've learned about EV batteries? Share your thoughts in the comments below!

@@ -1,0 +1,564 @@
+{
+  "episodeId": "ep06",
+  "title": "Why Your Electric Vehicle's Battery Suddenly Dies: The Hidden Li-ion Dendrite Menace",
+  "channelName": "Obsidian CAD Studio",
+  "thumbnailText": "THEY LIED.",
+  "thumbnailSub": "Why Your Electric Vehicle's Battery Suddenly Dies",
+  "fps": 24,
+  "durationSec": 36.24,
+  "durationInFrames": 869,
+  "accent": "#00E5FF",
+  "accentAlt": "#FFAB00",
+  "highlight": "#FF3D71",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 7.85,
+      "chapter": "01",
+      "badge": "TECH",
+      "title": "The Hook",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 0,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    },
+    {
+      "startSec": 7.85,
+      "endSec": 15.26,
+      "chapter": "02",
+      "badge": "TECH",
+      "title": "The Trap",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 1,
+      "explodeFactor": 0.53,
+      "accentHex": "#FFAB00"
+    },
+    {
+      "startSec": 15.26,
+      "endSec": 22.11,
+      "chapter": "03",
+      "badge": "TECH",
+      "title": "The Mechanism",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 2,
+      "explodeFactor": 0.81,
+      "accentHex": "#FF3D71"
+    },
+    {
+      "startSec": 22.11,
+      "endSec": 30.2,
+      "chapter": "04",
+      "badge": "TECH",
+      "title": "The Impact",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 3,
+      "explodeFactor": 0.25,
+      "accentHex": "#00E5FF"
+    },
+    {
+      "startSec": 30.2,
+      "endSec": 36.24,
+      "chapter": "05",
+      "badge": "TECH",
+      "title": "The Final Twist",
+      "statLabel": "METRIC",
+      "statValue": "\u2014",
+      "cameraPreset": 4,
+      "explodeFactor": 0.53,
+      "accentHex": "#FFAB00"
+    }
+  ],
+  "words": [
+    {
+      "word": "You're",
+      "start": 0.05,
+      "end": 0.36
+    },
+    {
+      "word": "cruising",
+      "start": 0.36,
+      "end": 0.669
+    },
+    {
+      "word": "down",
+      "start": 0.669,
+      "end": 0.979
+    },
+    {
+      "word": "the",
+      "start": 0.979,
+      "end": 1.289
+    },
+    {
+      "word": "road.",
+      "start": 1.289,
+      "end": 1.599
+    },
+    {
+      "word": "The",
+      "start": 1.599,
+      "end": 2.04
+    },
+    {
+      "word": "dashboard",
+      "start": 2.04,
+      "end": 2.482
+    },
+    {
+      "word": "glows",
+      "start": 2.482,
+      "end": 2.924
+    },
+    {
+      "word": "green.",
+      "start": 2.924,
+      "end": 3.365
+    },
+    {
+      "word": "Suddenly,",
+      "start": 3.365,
+      "end": 3.832
+    },
+    {
+      "word": "the",
+      "start": 3.832,
+      "end": 4.299
+    },
+    {
+      "word": "engine",
+      "start": 4.299,
+      "end": 4.766
+    },
+    {
+      "word": "sputters,",
+      "start": 4.766,
+      "end": 5.234
+    },
+    {
+      "word": "and",
+      "start": 5.234,
+      "end": 5.701
+    },
+    {
+      "word": "you're",
+      "start": 5.701,
+      "end": 6.168
+    },
+    {
+      "word": "stranded.",
+      "start": 6.168,
+      "end": 6.635
+    },
+    {
+      "word": "What",
+      "start": 6.635,
+      "end": 6.963
+    },
+    {
+      "word": "went",
+      "start": 6.963,
+      "end": 7.292
+    },
+    {
+      "word": "wrong?",
+      "start": 7.292,
+      "end": 7.62
+    },
+    {
+      "word": "It's",
+      "start": 7.62,
+      "end": 7.883
+    },
+    {
+      "word": "not",
+      "start": 7.883,
+      "end": 8.146
+    },
+    {
+      "word": "just",
+      "start": 8.146,
+      "end": 8.409
+    },
+    {
+      "word": "about",
+      "start": 8.409,
+      "end": 8.672
+    },
+    {
+      "word": "running",
+      "start": 8.672,
+      "end": 8.935
+    },
+    {
+      "word": "out",
+      "start": 8.935,
+      "end": 9.198
+    },
+    {
+      "word": "of",
+      "start": 9.198,
+      "end": 9.461
+    },
+    {
+      "word": "charge.",
+      "start": 9.461,
+      "end": 9.724
+    },
+    {
+      "word": "Inside",
+      "start": 9.724,
+      "end": 10.185
+    },
+    {
+      "word": "your",
+      "start": 10.185,
+      "end": 10.647
+    },
+    {
+      "word": "EV",
+      "start": 10.647,
+      "end": 11.109
+    },
+    {
+      "word": "battery,",
+      "start": 11.109,
+      "end": 11.571
+    },
+    {
+      "word": "hidden",
+      "start": 11.571,
+      "end": 12.033
+    },
+    {
+      "word": "dangers",
+      "start": 12.033,
+      "end": 12.495
+    },
+    {
+      "word": "lurk.",
+      "start": 12.495,
+      "end": 12.957
+    },
+    {
+      "word": "These",
+      "start": 12.957,
+      "end": 13.344
+    },
+    {
+      "word": "are",
+      "start": 13.344,
+      "end": 13.731
+    },
+    {
+      "word": "the",
+      "start": 13.731,
+      "end": 14.118
+    },
+    {
+      "word": "Li-ion",
+      "start": 14.118,
+      "end": 14.505
+    },
+    {
+      "word": "dendrites.",
+      "start": 14.505,
+      "end": 14.892
+    },
+    {
+      "word": "Dendrites",
+      "start": 14.892,
+      "end": 15.319
+    },
+    {
+      "word": "are",
+      "start": 15.319,
+      "end": 15.746
+    },
+    {
+      "word": "microscopic",
+      "start": 15.746,
+      "end": 16.174
+    },
+    {
+      "word": "spikes",
+      "start": 16.174,
+      "end": 16.601
+    },
+    {
+      "word": "of",
+      "start": 16.601,
+      "end": 17.028
+    },
+    {
+      "word": "lithium",
+      "start": 17.028,
+      "end": 17.455
+    },
+    {
+      "word": "that",
+      "start": 17.455,
+      "end": 17.882
+    },
+    {
+      "word": "grow",
+      "start": 17.882,
+      "end": 18.31
+    },
+    {
+      "word": "inside",
+      "start": 18.31,
+      "end": 18.737
+    },
+    {
+      "word": "the",
+      "start": 18.737,
+      "end": 19.164
+    },
+    {
+      "word": "battery.",
+      "start": 19.164,
+      "end": 19.591
+    },
+    {
+      "word": "They're",
+      "start": 19.591,
+      "end": 20.13
+    },
+    {
+      "word": "like",
+      "start": 20.13,
+      "end": 20.668
+    },
+    {
+      "word": "tiny,",
+      "start": 20.668,
+      "end": 21.207
+    },
+    {
+      "word": "invisible",
+      "start": 21.207,
+      "end": 21.745
+    },
+    {
+      "word": "thorns.",
+      "start": 21.745,
+      "end": 22.284
+    },
+    {
+      "word": "These",
+      "start": 22.284,
+      "end": 22.684
+    },
+    {
+      "word": "dendrites",
+      "start": 22.684,
+      "end": 23.084
+    },
+    {
+      "word": "can",
+      "start": 23.084,
+      "end": 23.484
+    },
+    {
+      "word": "short-circuit",
+      "start": 23.484,
+      "end": 23.884
+    },
+    {
+      "word": "your",
+      "start": 23.884,
+      "end": 24.284
+    },
+    {
+      "word": "battery,",
+      "start": 24.284,
+      "end": 24.684
+    },
+    {
+      "word": "causing",
+      "start": 24.684,
+      "end": 25.084
+    },
+    {
+      "word": "it",
+      "start": 25.084,
+      "end": 25.484
+    },
+    {
+      "word": "to",
+      "start": 25.484,
+      "end": 25.884
+    },
+    {
+      "word": "drain",
+      "start": 25.884,
+      "end": 26.284
+    },
+    {
+      "word": "fast",
+      "start": 26.284,
+      "end": 26.684
+    },
+    {
+      "word": "or",
+      "start": 26.684,
+      "end": 27.084
+    },
+    {
+      "word": "even",
+      "start": 27.084,
+      "end": 27.485
+    },
+    {
+      "word": "explode.",
+      "start": 27.485,
+      "end": 27.885
+    },
+    {
+      "word": "That's",
+      "start": 27.885,
+      "end": 28.09
+    },
+    {
+      "word": "what",
+      "start": 28.09,
+      "end": 28.296
+    },
+    {
+      "word": "happened",
+      "start": 28.296,
+      "end": 28.502
+    },
+    {
+      "word": "to",
+      "start": 28.502,
+      "end": 28.708
+    },
+    {
+      "word": "you",
+      "start": 28.708,
+      "end": 28.914
+    },
+    {
+      "word": "on",
+      "start": 28.914,
+      "end": 29.12
+    },
+    {
+      "word": "the",
+      "start": 29.12,
+      "end": 29.325
+    },
+    {
+      "word": "road.",
+      "start": 29.325,
+      "end": 29.531
+    },
+    {
+      "word": "So,",
+      "start": 29.531,
+      "end": 29.895
+    },
+    {
+      "word": "the",
+      "start": 29.895,
+      "end": 30.259
+    },
+    {
+      "word": "next",
+      "start": 30.259,
+      "end": 30.623
+    },
+    {
+      "word": "time",
+      "start": 30.623,
+      "end": 30.986
+    },
+    {
+      "word": "you",
+      "start": 30.986,
+      "end": 31.35
+    },
+    {
+      "word": "plug",
+      "start": 31.35,
+      "end": 31.714
+    },
+    {
+      "word": "in",
+      "start": 31.714,
+      "end": 32.078
+    },
+    {
+      "word": "your",
+      "start": 32.078,
+      "end": 32.442
+    },
+    {
+      "word": "EV,",
+      "start": 32.442,
+      "end": 32.805
+    },
+    {
+      "word": "remember:",
+      "start": 32.805,
+      "end": 33.169
+    },
+    {
+      "word": "dendrites",
+      "start": 33.169,
+      "end": 33.533
+    },
+    {
+      "word": "are",
+      "start": 33.533,
+      "end": 33.897
+    },
+    {
+      "word": "the",
+      "start": 33.897,
+      "end": 34.26
+    },
+    {
+      "word": "silent",
+      "start": 34.26,
+      "end": 34.624
+    },
+    {
+      "word": "killers.",
+      "start": 34.624,
+      "end": 34.988
+    },
+    {
+      "word": "Stay",
+      "start": 34.988,
+      "end": 35.595
+    },
+    {
+      "word": "vigilant!",
+      "start": 35.595,
+      "end": 36.202
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Why do EV batteries suddenly die? Find out the hidden Li-ion dendrite menace!",
+      "startSec": 0.0,
+      "endSec": 36.24
+    },
+    {
+      "title": "Microscopic killers in your EV battery: The Li-ion dendrites explained.",
+      "startSec": 7.85,
+      "endSec": 36.24
+    },
+    {
+      "title": "Keep your EV running: The dangers of Li-ion dendrites you need to know.",
+      "startSec": 15.26,
+      "endSec": 36.24
+    }
+  ]
+}
