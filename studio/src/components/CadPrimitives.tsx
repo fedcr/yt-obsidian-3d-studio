@@ -151,7 +151,7 @@ export const PinArray: React.FC<{
   const ref = useRef<THREE.InstancedMesh>(null);
   const total = rows * cols;
   useLayoutEffect(() => {
-    if (!ref.current) return;
+    if (!ref.current || typeof ref.current.setMatrixAt !== 'function') return;
     const dummy = new THREE.Object3D();
     let idx = 0;
     for (let r = 0; r < rows; r++) {
@@ -162,10 +162,12 @@ export const PinArray: React.FC<{
           (r - (rows - 1) / 2) * spacing
         );
         dummy.updateMatrix();
-        ref.current.setMatrixAt(idx++, dummy.matrix);
+        if (typeof ref.current?.setMatrixAt === 'function') {
+      ref.current.setMatrixAt(idx++, dummy.matrix);
+    }
       }
     }
-    ref.current.instanceMatrix.needsUpdate = true;
+    if (ref.current?.instanceMatrix) ref.current.instanceMatrix.needsUpdate = true;
   }, [rows, cols, spacing]);
 
   return (
