@@ -92,9 +92,9 @@ export const FinHeatSink: React.FC<{
       const x = -width / 2 + (i / Math.max(1, count - 1)) * width;
       dummy.position.set(x, height / 2, 0);
       dummy.updateMatrix();
-      meshRef.current.setMatrixAt(i, dummy.matrix);
+      if (typeof meshRef.current?.setMatrixAt === 'function') { meshRef.current.setMatrixAt(i, dummy.matrix); }
     }
-    meshRef.current.instanceMatrix.needsUpdate = true;
+    if (meshRef.current?.instanceMatrix) { meshRef.current.instanceMatrix.needsUpdate = true; }
   }, [count, width, height]);
 
   return (
@@ -162,12 +162,10 @@ export const PinArray: React.FC<{
           (r - (rows - 1) / 2) * spacing
         );
         dummy.updateMatrix();
-        if (typeof ref.current?.setMatrixAt === 'function') {
-      ref.current.setMatrixAt(idx++, dummy.matrix);
-    }
+        if (typeof ref.current?.setMatrixAt === 'function') { ref.current.setMatrixAt(idx++, dummy.matrix); }
       }
     }
-    if (ref.current?.instanceMatrix) ref.current.instanceMatrix.needsUpdate = true;
+    if (ref.current?.instanceMatrix) if (ref.current?.instanceMatrix) { ref.current.instanceMatrix.needsUpdate = true; }
   }, [rows, cols, spacing]);
 
   return (
